@@ -1,0 +1,331 @@
+2025-12-11 16:35:46,116 - Start polling
+2025-12-11 16:35:46,592 - Run polling for bot @gemini_nanobanana_bot id=8049387942 - 'Nano Banana'
+2025-12-11 16:35:52,614 - Update id=146963162 is not handled. Duration 655 ms by bot id=8049387942
+2025-12-11 16:35:52,615 - Cause exception while process update id=146963162 by bot id=8049387942
+AttributeError: 'GenerativeModel' object has no attribute 'generate_image_async'
+Traceback (most recent call last):
+  File "/Users/m1/SkyGroup/Gemini NanoBanana/.venv/lib/python3.9/site-packages/aiogram/dispatcher/dispatcher.py", line 309, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+  File "/Users/m1/SkyGroup/Gemini NanoBanana/.venv/lib/python3.9/site-packages/aiogram/dispatcher/dispatcher.py", line 158, in feed_update
+    response = await self.update.wrap_outer_middleware(
+  File "/Users/m1/SkyGroup/Gemini NanoBanana/.venv/lib/python3.9/site-packages/aiogram/dispatcher/middlewares/error.py", line 25, in __call__
+    return await handler(event, data)
+  File "/Users/m1/SkyGroup/Gemini NanoBanana/.venv/lib/python3.9/site-packages/aiogram/dispatcher/middlewares/user_context.py", line 56, in __call__
+    return await handler(event, data)
+  File "/Users/m1/SkyGroup/Gemini NanoBanana/.venv/lib/python3.9/site-packages/aiogram/fsm/middleware.py", line 42, in __call__
+    return await handler(event, data)
+  File "/Users/m1/SkyGroup/Gemini NanoBanana/.venv/lib/python3.9/site-packages/aiogram/dispatcher/event/telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+  File "/Users/m1/SkyGroup/Gemini NanoBanana/.venv/lib/python3.9/site-packages/aiogram/dispatcher/event/handler.py", line 43, in call
+    return await wrapped()
+  File "/Users/m1/SkyGroup/Gemini NanoBanana/.venv/lib/python3.9/site-packages/aiogram/dispatcher/dispatcher.py", line 276, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+  File "/Users/m1/SkyGroup/Gemini NanoBanana/.venv/lib/python3.9/site-packages/aiogram/dispatcher/router.py", line 146, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+  File "/Users/m1/SkyGroup/Gemini NanoBanana/.venv/lib/python3.9/site-packages/aiogram/dispatcher/router.py", line 141, in _wrapped
+    return await self._propagate_event(
+  File "/Users/m1/SkyGroup/Gemini NanoBanana/.venv/lib/python3.9/site-packages/aiogram/dispatcher/router.py", line 174, in _propagate_event
+    response = await router.propagate_event(update_type=update_type, event=event, **kwargs)
+  File "/Users/m1/SkyGroup/Gemini NanoBanana/.venv/lib/python3.9/site-packages/aiogram/dispatcher/router.py", line 146, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+  File "/Users/m1/SkyGroup/Gemini NanoBanana/.venv/lib/python3.9/site-packages/aiogram/dispatcher/router.py", line 141, in _wrapped
+    return await self._propagate_event(
+  File "/Users/m1/SkyGroup/Gemini NanoBanana/.venv/lib/python3.9/site-packages/aiogram/dispatcher/router.py", line 166, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+  File "/Users/m1/SkyGroup/Gemini NanoBanana/.venv/lib/python3.9/site-packages/aiogram/dispatcher/event/telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+  File "/Users/m1/SkyGroup/Gemini NanoBanana/.venv/lib/python3.9/site-packages/aiogram/dispatcher/event/handler.py", line 43, in call
+    return await wrapped()
+  File "/Users/m1/SkyGroup/Gemini NanoBanana/handlers.py", line 50, in gen_img
+    img = await generate_image(prompt)
+  File "/Users/m1/SkyGroup/Gemini NanoBanana/gemini.py", line 18, in generate_image
+    response = await model.generate_image_async(prompt)
+AttributeError: 'GenerativeModel' object has no attribute 'generate_image_async'
+2025-12-11 16:37:23,077 - Received SIGINT signal
+2025-12-11 16:37:23,080 - Polling stopped for bot @gemini_nanobanana_bot id=8049387942 - 'Nano Banana'
+2025-12-11 16:37:23,081 - Polling stopped
+2025-12-11 16:37:37,211 - Start polling
+2025-12-11 16:37:37,679 - Run polling for bot @gemini_nanobanana_bot id=8049387942 - 'Nano Banana'
+2025-12-11 16:37:48,356 - Update id=146963163 is handled. Duration 658 ms by bot id=8049387942
+2025-12-11 16:37:59,963 - Update id=146963164 is not handled. Duration 289 ms by bot id=8049387942
+2025-12-11 16:37:59,964 - Cause exception while process update id=146963164 by bot id=8049387942
+AttributeError: 'GenerativeModel' object has no attribute 'generate_image'
+Traceback (most recent call last):
+  File "/Users/m1/SkyGroup/Gemini NanoBanana/.venv/lib/python3.9/site-packages/aiogram/dispatcher/dispatcher.py", line 309, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+  File "/Users/m1/SkyGroup/Gemini NanoBanana/.venv/lib/python3.9/site-packages/aiogram/dispatcher/dispatcher.py", line 158, in feed_update
+    response = await self.update.wrap_outer_middleware(
+  File "/Users/m1/SkyGroup/Gemini NanoBanana/.venv/lib/python3.9/site-packages/aiogram/dispatcher/middlewares/error.py", line 25, in __call__
+    return await handler(event, data)
+  File "/Users/m1/SkyGroup/Gemini NanoBanana/.venv/lib/python3.9/site-packages/aiogram/dispatcher/middlewares/user_context.py", line 56, in __call__
+    return await handler(event, data)
+  File "/Users/m1/SkyGroup/Gemini NanoBanana/.venv/lib/python3.9/site-packages/aiogram/fsm/middleware.py", line 42, in __call__
+    return await handler(event, data)
+  File "/Users/m1/SkyGroup/Gemini NanoBanana/.venv/lib/python3.9/site-packages/aiogram/dispatcher/event/telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+  File "/Users/m1/SkyGroup/Gemini NanoBanana/.venv/lib/python3.9/site-packages/aiogram/dispatcher/event/handler.py", line 43, in call
+    return await wrapped()
+  File "/Users/m1/SkyGroup/Gemini NanoBanana/.venv/lib/python3.9/site-packages/aiogram/dispatcher/dispatcher.py", line 276, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+  File "/Users/m1/SkyGroup/Gemini NanoBanana/.venv/lib/python3.9/site-packages/aiogram/dispatcher/router.py", line 146, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+  File "/Users/m1/SkyGroup/Gemini NanoBanana/.venv/lib/python3.9/site-packages/aiogram/dispatcher/router.py", line 141, in _wrapped
+    return await self._propagate_event(
+  File "/Users/m1/SkyGroup/Gemini NanoBanana/.venv/lib/python3.9/site-packages/aiogram/dispatcher/router.py", line 174, in _propagate_event
+    response = await router.propagate_event(update_type=update_type, event=event, **kwargs)
+  File "/Users/m1/SkyGroup/Gemini NanoBanana/.venv/lib/python3.9/site-packages/aiogram/dispatcher/router.py", line 146, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+  File "/Users/m1/SkyGroup/Gemini NanoBanana/.venv/lib/python3.9/site-packages/aiogram/dispatcher/router.py", line 141, in _wrapped
+    return await self._propagate_event(
+  File "/Users/m1/SkyGroup/Gemini NanoBanana/.venv/lib/python3.9/site-packages/aiogram/dispatcher/router.py", line 166, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+  File "/Users/m1/SkyGroup/Gemini NanoBanana/.venv/lib/python3.9/site-packages/aiogram/dispatcher/event/telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+  File "/Users/m1/SkyGroup/Gemini NanoBanana/.venv/lib/python3.9/site-packages/aiogram/dispatcher/event/handler.py", line 43, in call
+    return await wrapped()
+  File "/Users/m1/SkyGroup/Gemini NanoBanana/handlers.py", line 50, in gen_img
+    img = await generate_image(prompt)
+  File "/Users/m1/SkyGroup/Gemini NanoBanana/gemini.py", line 17, in generate_image
+    response = model.generate_image(prompt)
+AttributeError: 'GenerativeModel' object has no attribute 'generate_image'
+2025-12-11 16:38:34,147 - Received SIGINT signal
+2025-12-11 16:38:34,150 - Polling stopped for bot @gemini_nanobanana_bot id=8049387942 - 'Nano Banana'
+2025-12-11 16:38:34,150 - Polling stopped
+2025-12-11 16:38:38,563 - Start polling
+2025-12-11 16:38:39,052 - Run polling for bot @gemini_nanobanana_bot id=8049387942 - 'Nano Banana'
+2025-12-11 16:38:48,254 - Update id=146963165 is not handled. Duration 649 ms by bot id=8049387942
+2025-12-11 16:38:48,255 - Cause exception while process update id=146963165 by bot id=8049387942
+AttributeError: module 'google.generativeai' has no attribute 'generate'
+Traceback (most recent call last):
+  File "/Users/m1/SkyGroup/Gemini NanoBanana/.venv/lib/python3.9/site-packages/aiogram/dispatcher/dispatcher.py", line 309, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+  File "/Users/m1/SkyGroup/Gemini NanoBanana/.venv/lib/python3.9/site-packages/aiogram/dispatcher/dispatcher.py", line 158, in feed_update
+    response = await self.update.wrap_outer_middleware(
+  File "/Users/m1/SkyGroup/Gemini NanoBanana/.venv/lib/python3.9/site-packages/aiogram/dispatcher/middlewares/error.py", line 25, in __call__
+    return await handler(event, data)
+  File "/Users/m1/SkyGroup/Gemini NanoBanana/.venv/lib/python3.9/site-packages/aiogram/dispatcher/middlewares/user_context.py", line 56, in __call__
+    return await handler(event, data)
+  File "/Users/m1/SkyGroup/Gemini NanoBanana/.venv/lib/python3.9/site-packages/aiogram/fsm/middleware.py", line 42, in __call__
+    return await handler(event, data)
+  File "/Users/m1/SkyGroup/Gemini NanoBanana/.venv/lib/python3.9/site-packages/aiogram/dispatcher/event/telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+  File "/Users/m1/SkyGroup/Gemini NanoBanana/.venv/lib/python3.9/site-packages/aiogram/dispatcher/event/handler.py", line 43, in call
+    return await wrapped()
+  File "/Users/m1/SkyGroup/Gemini NanoBanana/.venv/lib/python3.9/site-packages/aiogram/dispatcher/dispatcher.py", line 276, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+  File "/Users/m1/SkyGroup/Gemini NanoBanana/.venv/lib/python3.9/site-packages/aiogram/dispatcher/router.py", line 146, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+  File "/Users/m1/SkyGroup/Gemini NanoBanana/.venv/lib/python3.9/site-packages/aiogram/dispatcher/router.py", line 141, in _wrapped
+    return await self._propagate_event(
+  File "/Users/m1/SkyGroup/Gemini NanoBanana/.venv/lib/python3.9/site-packages/aiogram/dispatcher/router.py", line 174, in _propagate_event
+    response = await router.propagate_event(update_type=update_type, event=event, **kwargs)
+  File "/Users/m1/SkyGroup/Gemini NanoBanana/.venv/lib/python3.9/site-packages/aiogram/dispatcher/router.py", line 146, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+  File "/Users/m1/SkyGroup/Gemini NanoBanana/.venv/lib/python3.9/site-packages/aiogram/dispatcher/router.py", line 141, in _wrapped
+    return await self._propagate_event(
+  File "/Users/m1/SkyGroup/Gemini NanoBanana/.venv/lib/python3.9/site-packages/aiogram/dispatcher/router.py", line 166, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+  File "/Users/m1/SkyGroup/Gemini NanoBanana/.venv/lib/python3.9/site-packages/aiogram/dispatcher/event/telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+  File "/Users/m1/SkyGroup/Gemini NanoBanana/.venv/lib/python3.9/site-packages/aiogram/dispatcher/event/handler.py", line 43, in call
+    return await wrapped()
+  File "/Users/m1/SkyGroup/Gemini NanoBanana/handlers.py", line 50, in gen_img
+    img = await generate_image(prompt)
+  File "/Users/m1/SkyGroup/Gemini NanoBanana/gemini.py", line 14, in generate_image
+    response = genai.generate(
+AttributeError: module 'google.generativeai' has no attribute 'generate'
+2025-12-11 16:39:38,976 - Received SIGINT signal
+2025-12-11 16:39:38,978 - Polling stopped for bot @gemini_nanobanana_bot id=8049387942 - 'Nano Banana'
+2025-12-11 16:39:38,979 - Polling stopped
+2025-12-11 16:39:42,953 - Start polling
+2025-12-11 16:39:43,429 - Run polling for bot @gemini_nanobanana_bot id=8049387942 - 'Nano Banana'
+2025-12-11 16:39:54,133 - Update id=146963166 is not handled. Duration 750 ms by bot id=8049387942
+2025-12-11 16:39:54,134 - Cause exception while process update id=146963166 by bot id=8049387942
+AttributeError: module 'google.generativeai' has no attribute 'generate'
+Traceback (most recent call last):
+  File "/Users/m1/SkyGroup/Gemini NanoBanana/.venv/lib/python3.9/site-packages/aiogram/dispatcher/dispatcher.py", line 309, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+  File "/Users/m1/SkyGroup/Gemini NanoBanana/.venv/lib/python3.9/site-packages/aiogram/dispatcher/dispatcher.py", line 158, in feed_update
+    response = await self.update.wrap_outer_middleware(
+  File "/Users/m1/SkyGroup/Gemini NanoBanana/.venv/lib/python3.9/site-packages/aiogram/dispatcher/middlewares/error.py", line 25, in __call__
+    return await handler(event, data)
+  File "/Users/m1/SkyGroup/Gemini NanoBanana/.venv/lib/python3.9/site-packages/aiogram/dispatcher/middlewares/user_context.py", line 56, in __call__
+    return await handler(event, data)
+  File "/Users/m1/SkyGroup/Gemini NanoBanana/.venv/lib/python3.9/site-packages/aiogram/fsm/middleware.py", line 42, in __call__
+    return await handler(event, data)
+  File "/Users/m1/SkyGroup/Gemini NanoBanana/.venv/lib/python3.9/site-packages/aiogram/dispatcher/event/telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+  File "/Users/m1/SkyGroup/Gemini NanoBanana/.venv/lib/python3.9/site-packages/aiogram/dispatcher/event/handler.py", line 43, in call
+    return await wrapped()
+  File "/Users/m1/SkyGroup/Gemini NanoBanana/.venv/lib/python3.9/site-packages/aiogram/dispatcher/dispatcher.py", line 276, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+  File "/Users/m1/SkyGroup/Gemini NanoBanana/.venv/lib/python3.9/site-packages/aiogram/dispatcher/router.py", line 146, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+  File "/Users/m1/SkyGroup/Gemini NanoBanana/.venv/lib/python3.9/site-packages/aiogram/dispatcher/router.py", line 141, in _wrapped
+    return await self._propagate_event(
+  File "/Users/m1/SkyGroup/Gemini NanoBanana/.venv/lib/python3.9/site-packages/aiogram/dispatcher/router.py", line 174, in _propagate_event
+    response = await router.propagate_event(update_type=update_type, event=event, **kwargs)
+  File "/Users/m1/SkyGroup/Gemini NanoBanana/.venv/lib/python3.9/site-packages/aiogram/dispatcher/router.py", line 146, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+  File "/Users/m1/SkyGroup/Gemini NanoBanana/.venv/lib/python3.9/site-packages/aiogram/dispatcher/router.py", line 141, in _wrapped
+    return await self._propagate_event(
+  File "/Users/m1/SkyGroup/Gemini NanoBanana/.venv/lib/python3.9/site-packages/aiogram/dispatcher/router.py", line 166, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+  File "/Users/m1/SkyGroup/Gemini NanoBanana/.venv/lib/python3.9/site-packages/aiogram/dispatcher/event/telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+  File "/Users/m1/SkyGroup/Gemini NanoBanana/.venv/lib/python3.9/site-packages/aiogram/dispatcher/event/handler.py", line 43, in call
+    return await wrapped()
+  File "/Users/m1/SkyGroup/Gemini NanoBanana/handlers.py", line 50, in gen_img
+    img = generate_image(prompt)
+  File "/Users/m1/SkyGroup/Gemini NanoBanana/gemini.py", line 14, in generate_image
+    response = genai.generate(
+AttributeError: module 'google.generativeai' has no attribute 'generate'
+2025-12-11 16:41:36,475 - Received SIGINT signal
+2025-12-11 16:41:36,478 - Polling stopped for bot @gemini_nanobanana_bot id=8049387942 - 'Nano Banana'
+2025-12-11 16:41:36,479 - Polling stopped
+2025-12-11 16:43:06,624 - Start polling
+2025-12-11 16:43:07,106 - Run polling for bot @gemini_nanobanana_bot id=8049387942 - 'Nano Banana'
+2025-12-11 16:43:10,566 - Update id=146963167 is handled. Duration 645 ms by bot id=8049387942
+2025-12-11 16:43:14,550 - Update id=146963168 is not handled. Duration 283 ms by bot id=8049387942
+2025-12-11 16:43:14,551 - Cause exception while process update id=146963168 by bot id=8049387942
+AttributeError: module 'google.generativeai' has no attribute 'images'
+Traceback (most recent call last):
+  File "/Users/m1/SkyGroup/Gemini NanoBanana/.venv/lib/python3.9/site-packages/aiogram/dispatcher/dispatcher.py", line 309, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+  File "/Users/m1/SkyGroup/Gemini NanoBanana/.venv/lib/python3.9/site-packages/aiogram/dispatcher/dispatcher.py", line 158, in feed_update
+    response = await self.update.wrap_outer_middleware(
+  File "/Users/m1/SkyGroup/Gemini NanoBanana/.venv/lib/python3.9/site-packages/aiogram/dispatcher/middlewares/error.py", line 25, in __call__
+    return await handler(event, data)
+  File "/Users/m1/SkyGroup/Gemini NanoBanana/.venv/lib/python3.9/site-packages/aiogram/dispatcher/middlewares/user_context.py", line 56, in __call__
+    return await handler(event, data)
+  File "/Users/m1/SkyGroup/Gemini NanoBanana/.venv/lib/python3.9/site-packages/aiogram/fsm/middleware.py", line 42, in __call__
+    return await handler(event, data)
+  File "/Users/m1/SkyGroup/Gemini NanoBanana/.venv/lib/python3.9/site-packages/aiogram/dispatcher/event/telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+  File "/Users/m1/SkyGroup/Gemini NanoBanana/.venv/lib/python3.9/site-packages/aiogram/dispatcher/event/handler.py", line 43, in call
+    return await wrapped()
+  File "/Users/m1/SkyGroup/Gemini NanoBanana/.venv/lib/python3.9/site-packages/aiogram/dispatcher/dispatcher.py", line 276, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+  File "/Users/m1/SkyGroup/Gemini NanoBanana/.venv/lib/python3.9/site-packages/aiogram/dispatcher/router.py", line 146, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+  File "/Users/m1/SkyGroup/Gemini NanoBanana/.venv/lib/python3.9/site-packages/aiogram/dispatcher/router.py", line 141, in _wrapped
+    return await self._propagate_event(
+  File "/Users/m1/SkyGroup/Gemini NanoBanana/.venv/lib/python3.9/site-packages/aiogram/dispatcher/router.py", line 174, in _propagate_event
+    response = await router.propagate_event(update_type=update_type, event=event, **kwargs)
+  File "/Users/m1/SkyGroup/Gemini NanoBanana/.venv/lib/python3.9/site-packages/aiogram/dispatcher/router.py", line 146, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+  File "/Users/m1/SkyGroup/Gemini NanoBanana/.venv/lib/python3.9/site-packages/aiogram/dispatcher/router.py", line 141, in _wrapped
+    return await self._propagate_event(
+  File "/Users/m1/SkyGroup/Gemini NanoBanana/.venv/lib/python3.9/site-packages/aiogram/dispatcher/router.py", line 166, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+  File "/Users/m1/SkyGroup/Gemini NanoBanana/.venv/lib/python3.9/site-packages/aiogram/dispatcher/event/telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+  File "/Users/m1/SkyGroup/Gemini NanoBanana/.venv/lib/python3.9/site-packages/aiogram/dispatcher/event/handler.py", line 43, in call
+    return await wrapped()
+  File "/Users/m1/SkyGroup/Gemini NanoBanana/handlers.py", line 50, in gen_img
+    img = generate_image(prompt)
+  File "/Users/m1/SkyGroup/Gemini NanoBanana/gemini.py", line 15, in generate_image
+    response = genai.images.generate(
+AttributeError: module 'google.generativeai' has no attribute 'images'
+2025-12-11 16:46:05,914 - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2025-12-11 16:46:05,919 - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8049387942)
+2025-12-11 16:46:17,391 - Connection established (tryings = 1, bot id = 8049387942)
+2025-12-11 17:02:09,748 - Received SIGINT signal
+2025-12-11 17:02:09,787 - Polling stopped for bot @gemini_nanobanana_bot id=8049387942 - 'Nano Banana'
+2025-12-11 17:02:09,790 - Polling stopped
+2025-12-11 17:02:13,579 - Start polling
+2025-12-11 17:02:14,079 - Run polling for bot @gemini_nanobanana_bot id=8049387942 - 'Nano Banana'
+2025-12-11 17:02:20,634 - Update id=146963169 is not handled. Duration 657 ms by bot id=8049387942
+2025-12-11 17:02:20,634 - Cause exception while process update id=146963169 by bot id=8049387942
+AttributeError: module 'google.generativeai' has no attribute 'images'
+Traceback (most recent call last):
+  File "/Users/m1/SkyGroup/Gemini NanoBanana/.venv/lib/python3.9/site-packages/aiogram/dispatcher/dispatcher.py", line 309, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+  File "/Users/m1/SkyGroup/Gemini NanoBanana/.venv/lib/python3.9/site-packages/aiogram/dispatcher/dispatcher.py", line 158, in feed_update
+    response = await self.update.wrap_outer_middleware(
+  File "/Users/m1/SkyGroup/Gemini NanoBanana/.venv/lib/python3.9/site-packages/aiogram/dispatcher/middlewares/error.py", line 25, in __call__
+    return await handler(event, data)
+  File "/Users/m1/SkyGroup/Gemini NanoBanana/.venv/lib/python3.9/site-packages/aiogram/dispatcher/middlewares/user_context.py", line 56, in __call__
+    return await handler(event, data)
+  File "/Users/m1/SkyGroup/Gemini NanoBanana/.venv/lib/python3.9/site-packages/aiogram/fsm/middleware.py", line 42, in __call__
+    return await handler(event, data)
+  File "/Users/m1/SkyGroup/Gemini NanoBanana/.venv/lib/python3.9/site-packages/aiogram/dispatcher/event/telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+  File "/Users/m1/SkyGroup/Gemini NanoBanana/.venv/lib/python3.9/site-packages/aiogram/dispatcher/event/handler.py", line 43, in call
+    return await wrapped()
+  File "/Users/m1/SkyGroup/Gemini NanoBanana/.venv/lib/python3.9/site-packages/aiogram/dispatcher/dispatcher.py", line 276, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+  File "/Users/m1/SkyGroup/Gemini NanoBanana/.venv/lib/python3.9/site-packages/aiogram/dispatcher/router.py", line 146, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+  File "/Users/m1/SkyGroup/Gemini NanoBanana/.venv/lib/python3.9/site-packages/aiogram/dispatcher/router.py", line 141, in _wrapped
+    return await self._propagate_event(
+  File "/Users/m1/SkyGroup/Gemini NanoBanana/.venv/lib/python3.9/site-packages/aiogram/dispatcher/router.py", line 174, in _propagate_event
+    response = await router.propagate_event(update_type=update_type, event=event, **kwargs)
+  File "/Users/m1/SkyGroup/Gemini NanoBanana/.venv/lib/python3.9/site-packages/aiogram/dispatcher/router.py", line 146, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+  File "/Users/m1/SkyGroup/Gemini NanoBanana/.venv/lib/python3.9/site-packages/aiogram/dispatcher/router.py", line 141, in _wrapped
+    return await self._propagate_event(
+  File "/Users/m1/SkyGroup/Gemini NanoBanana/.venv/lib/python3.9/site-packages/aiogram/dispatcher/router.py", line 166, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+  File "/Users/m1/SkyGroup/Gemini NanoBanana/.venv/lib/python3.9/site-packages/aiogram/dispatcher/event/telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+  File "/Users/m1/SkyGroup/Gemini NanoBanana/.venv/lib/python3.9/site-packages/aiogram/dispatcher/event/handler.py", line 43, in call
+    return await wrapped()
+  File "/Users/m1/SkyGroup/Gemini NanoBanana/handlers.py", line 50, in gen_img
+    img = generate_image(prompt)
+  File "/Users/m1/SkyGroup/Gemini NanoBanana/gemini.py", line 15, in generate_image
+    response = genai.images.generate(
+AttributeError: module 'google.generativeai' has no attribute 'images'
+2025-12-11 17:02:47,264 - Received SIGINT signal
+2025-12-11 17:02:47,267 - Polling stopped for bot @gemini_nanobanana_bot id=8049387942 - 'Nano Banana'
+2025-12-11 17:02:47,267 - Polling stopped
+2025-12-11 17:15:07,058 - 6339466530 - 3D embossed glossy contour render of center-aligned Apple on a flat surface, perfectly centered composition with ample negative space surrounding the object for a premium minimalist aesthetic. Monochromatic Ice palette with soft tonal gradients. The object is defined by a raised, smooth, liquid-like glass bezel or chrome rim, creating a blind emboss effect where the interior matches the background. Matte surface finish with fine film grain or noise texture overlay. Soft diffuse lighting, strong specular highlights on the rounded edges, top-down view.
+2025-12-11 17:16:28,695 - 8106687322 - Сделай цветок
+2025-12-11 17:22:01,191 - 5398946747 - Хочу суши с крыльями который купается в бане
+2025-12-11 17:22:54,837 - 6339466530 - CITY=Kazan
+ Russan Present a clear, 45° top-down isometric miniature 3D cartoon
+ scene of OSH, featuring its most iconic landmarks and architectural 
+elements. Use soft, refined textures with realistic PBR materials and 
+gentle, lifelike lighting and shadows. Integrate the current weather 
+conditions directly into the city environment to create an immersive 
+atmospheric mood. Use a clean, minimalistic composition with a soft, 
+solid-colored background. At the top-center, place the title "Kazan" in 
+large bold text, a prominent weather icon beneath it, then the date 
+(small text) and temperature (medium text). All text must be centered 
+with consistent spacing, and may subtly overlap the tops of the 
+buildings. Square 1080x1080 dimension.
+2025-12-11 17:24:04,327 - 6339466530 - A professional brand identity bento-grid showcase for a brand named
+"BAI-MAN" Construction company. The image is split into a cohesive layout of rectangular cards teaturing:
+1. A dynamic key visual showing the product or service in action with a logo overlay.
+2. A social media mockup post with bold typography and a thematic photo.
+3. A minimalist logo construction grid diagram on a solid color background.
+4. A vertical advertising poster featuring a close-up macro texture related to the niche.
+5. A brand color palette section with 4 matching swatches.
+The design style, color scheme, and objects are strictly thematic and culturally relevant to the Construction company.
+2025-12-11 17:24:47,124 - 6339466530 - CITY=OSH Kyrgyzstan Present a clear, 45° top-down isometric miniature 3D cartoon scene of OSH, featuring its most iconic landmarks and architectural elements. Use soft, refined textures with realistic PBR materials and gentle, lifelike lighting and shadows. Integrate the current weather conditions directly into the city environment to create an immersive atmospheric mood. Use a clean, minimalistic composition with a soft, solid-colored background. At the top-center, place the title "OSH" in large bold text, a prominent weather icon beneath it, then the date (small text) and temperature (medium text). All text must be centered with consistent spacing, and may subtly overlap the tops of the buildings. Square 1080x1080 dimension.
+2025-12-11 17:28:18,571 - 6339466530 - CITY=OSH Kyrgyzstan Present a clear, 45° top-down isometric miniature 3D cartoon scene of OSH, featuring its most iconic landmarks and architectural elements. Use soft, refined textures with realistic PBR materials and gentle, lifelike lighting and shadows. Integrate the current weather conditions directly into the city environment to create an immersive atmospheric mood. Use a clean, minimalistic composition with a soft, solid-colored background. At the top-center, place the title "OSH" in large bold text, a prominent weather icon beneath it, then the date (small text) and temperature (medium text). All text must be centered with consistent spacing, and may subtly overlap the tops of the buildings. Square 1080x1080 dimension.
+2025-12-11 17:30:13,024 - 6339466530 - Osh Kyrgyzstan lego style
+2025-12-11 17:38:17,386 - 5398946747 - edit: Нужно чтобы там  были видны лучи солнца
+2025-12-11 17:40:34,332 - 6339466530 - Сгенерируй мне логотип для Детелинг центра KenSai профиссеонально на белом фоне
+2025-12-11 17:41:28,967 - 6339466530 - Сгенерируй Мне логотип для бота NanoBanana телеграм
+2025-12-11 17:43:50,334 - 6339466530 - Сгенерируй что ты умеешь в постере
+2025-12-11 17:44:14,132 - 6339466530 - Сгенерируй приветсвие
+2025-12-11 17:46:55,578 - 6620985985 - edit: сгенерируй мне такое фото
+2025-12-11 17:47:27,983 - 6620985985 - задний фон белый и удали планшет
+2025-12-11 17:47:52,068 - 6620985985 - задний фон белый и удали планшет
+2025-12-11 17:48:37,357 - 6620985985 - edit: удали задний фон и планшет
+2025-12-11 17:49:42,085 - 6620985985 - edit: удали задний фон и планшет и линии со скриншота и ненужные иконки
+2025-12-11 17:49:55,906 - 6339466530 - Сгенерируй мне иллюстрацию которое будет 3 человека 2 смотрят на 3 тему у которого в руках стоит пистолет Дигл
+2025-12-11 17:51:05,578 - 6339466530 - Сгенерируй мне иллюстрацию которое будет 3 человека 2 смотрят на 3 тему у которого в руках стоит пистолет Дигл
+2025-12-11 17:51:15,740 - 6339466530 - Сгенерируй мне иллюстрацию которое будет 3 человека 2 смотрят на 3 тему у которого в руках стоит пистолет Дигл
+2025-12-11 17:53:48,936 - 6339466530 - сгенерируй как мужчина курит сигарету возле своей машины  deaweo tiko
+2025-12-11 17:56:02,496 - 6339466530 - сгенерируй big blаck cоск
+2025-12-11 17:56:31,687 - 6620985985 - edit: удали задний фон и планшет и линии со скриншота и ненужные иконки
+2025-12-11 17:56:45,395 - 6339466530 - generate beauty asian-caucase girl
+2025-12-11 17:57:24,757 - 6620985985 - edit: задний фон белый, и планшет и линии со скриншота и ненужные иконки
+2025-12-11 17:59:29,473 - 6620985985 - edit: задний фон белый, и планшет и линии со скриншота и ненужные иконки удали
+2025-12-11 18:00:09,798 - 6620985985 - edit: задний фон белый, и планшет и линии со скриншота и ненужные иконки удали а собаку и веревку оставь
+2025-12-11 18:01:46,150 - 978167437 - edit: Make this image look like a Polaroid photo. The background should be a plain white curtain.
+
+The guy should be standing behind the girl Jenni Blackpink, gently hugging her from behind. Keep their facial features and body positions natural and unchanged. Add soft flash lighting and slight motion blur to make it feel like a spontaneous shot taken in a ark room. The image should look unposed and candid, like a random moment captured by chance. No extra props, just the two of them.
+2025-12-11 18:02:01,760 - 978167437 - Еще раз
